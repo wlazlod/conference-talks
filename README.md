@@ -5,7 +5,8 @@ Repository of conference presentations
 
 | Date | Talk | Event | Materials |
 |---|---|---|---|
-| 2026-10-28 | Odpowiedzialne AI w scoringu kredytowym: lekcje dla każdego, kto pozwala algorytmom decydować o ludziach | Polski Kongres AI, Łódź | [slides](2026-10-28-PKAI/odpowiedzialne-ai-w-scoringu-kredytowym.pdf) |
+| 2026-11-27 | Fairness to wybór, nie metryka: wyzwania debiasingu modeli i gdzie jest pole manewru | Data Science Summit, Warsaw | [slides](2026-11-27-DSS/fairness-to-wybor-nie-metryka.pdf) · [write-up](https://datadeer.pl/notes/fairness-is-a-choice.html) |
+| 2026-10-28 | Odpowiedzialne AI w scoringu kredytowym: lekcje dla każdego, kto pozwala algorytmom decydować o ludziach | Polski Kongres AI, Łódź | [slides](2026-10-28-PKAI/odpowiedzialne-ai-w-scoringu-kredytowym.pdf) · [write-up](https://datadeer.pl/notes/four-questions-responsible-ai.html) |
 | 2026-06-18 | The Scorecard Illusion: Why SHAP values are not points (and how they can fool you) | Data Science Summit, AI Edition, Warsaw | [slides](2026-06-18-DSS-AI/the-scorecard-illusion.pdf) · [write-up](https://datadeer.pl/notes/shap-values-are-not-points.html) |
 | 2026 | Curing Semantic Debt: Practical Applications of Knowledge Graphs in ML (with Kamil Golis) | GHOST Day, Poznań | — |
 | 2025 | Poza Feature Store: jak Ontologie Semantyczne mogą przyspieszyć rozwój modeli ML | Data Science Summit, Warsaw | — |
@@ -15,6 +16,17 @@ Repository of conference presentations
 See [`CITATION.cff`](CITATION.cff) for the repository as a whole, or cite an individual talk:
 
 ```bibtex
+@misc{wlazlo2026fairness,
+  author       = {Wlaz{\l}o, Daniel},
+  title        = {Fairness to wyb{\'o}r, nie metryka: wyzwania debiasingu
+                  modeli i gdzie jest pole manewru},
+  year         = {2026},
+  month        = nov,
+  howpublished = {Talk at the Data Science Summit, Warsaw, Poland},
+  note         = {In Polish},
+  url          = {https://github.com/wlazlod/conference-talks}
+}
+
 @misc{wlazlo2026odpowiedzialne,
   author       = {Wlaz{\l}o, Daniel},
   title        = {Odpowiedzialne {AI} w scoringu kredytowym: lekcje dla
